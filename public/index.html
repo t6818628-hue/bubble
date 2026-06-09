@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>K-POP пузырь</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1> Информационный пузырь K-POP</h1>
+    <p class="desc">Лайкайте посты — алгоритм запоминает ваши предпочтения. Глобальные релизы (🌍) показываются всегда.</p>
+
+    <div class="stats">
+        <div> Ваш стиль: <strong id="prefLabel">нейтральный</strong></div>
+        <div> Всего постов: <strong id="totalCount">0</strong></div>
+        <div> Лайков: <strong id="likedCount">0</strong></div>
+    </div>
+
+    <div class="controls">
+        <button id="breakBtn"> Сломать пузырь (на 5 секунд)</button>
+        <button id="resetBtn"> Сбросить все лайки</button>
+    </div>
+
+    <div class="feed" id="feed"></div>
+
+    <div class="compare">
+        <h3>Сравнение двух пользователей</h3>
+        <div class="compare-row">
+            <select id="compareA">
+                <option value="gg">Пользователь А: лайкал женские</option>
+                <option value="bg">Пользователь А: лайкал мужские</option>
+                <option value="both">Пользователь А: лайкал и те, и другие</option>
+            </select>
+            <select id="compareB">
+                <option value="gg">Пользователь Б: лайкал женские</option>
+                <option value="bg" selected>Пользователь Б: лайкал мужские</option>
+                <option value="both">Пользователь Б: лайкал и те, и другие</option>
+            </select>
+            <button id="compareBtn">Сравнить ленты</button>
+        </div>
+        <div id="compareResult"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

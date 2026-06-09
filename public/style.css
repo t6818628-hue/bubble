@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+    color: #1f5880;
+}
+
+.desc {
+    margin-bottom: 20px;
+    color: #555;
+    border-left: 3px solid #1f5880;
+    padding-left: 12px;
+}
+
+.stats {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+}
+
+.controls, .radical-control, .compare {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+}
+
+select, button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: white;
+    cursor: pointer;
+}
+
+button {
+    background: #1f5880;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background: #0e3e5e;
+}
+
+.feed {
+    max-height: 500px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+.post {
+    background: white;
+    border-left: 4px solid #1f5880;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+.post.liked {
+    background: #e9f3fc;
+    border-left-color: #ffb347;
+}
+
+.post-title {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+}
+
+.post-text {
+    font-size: 0.9rem;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.post-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.75rem;
+    color: #777;
+}
+
+.like-btn {
+    background: none;
+    border: none;
+    color: #1f5880;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 20px;
+}
+
+.like-btn.liked {
+    color: #e67e22;
+}
+
+.radical-control {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+#radicalSlider {
+    flex: 1;
+    max-width: 300px;
+}
+
+.compare-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+#compareResult {
+    margin-top: 12px;
+    padding: 10px;
+    background: #eef2f8;
+    border-radius: 8px;
+    font-size: 0.85rem;
+}
